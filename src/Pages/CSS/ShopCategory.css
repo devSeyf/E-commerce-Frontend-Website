@@ -1,0 +1,105 @@
+.shopcategory{
+    width: 100%;
+}
+.shopcategory-banner{
+    display: block;
+    margin: 30px auto;
+    width: min(1200px, 90%);
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+    object-fit: cover;
+}
+.shopcategory-indexShort{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: min(1200px, 90%);
+    margin: 20px auto 10px auto;
+    padding: 14px 18px;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.6);
+    border: 1px solid rgba(0,0,0,0.06);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+    backdrop-filter: blur(6px);
+}
+.shopcategory-short{
+    padding: 10px 16px;
+    border-radius: 40px;
+    border: 1px solid #e3e3e3;
+    background: #fff;
+    color: #222;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: box-shadow 200ms ease, transform 200ms ease;
+}
+.shopcategory-short:hover{
+    box-shadow: 0 10px 22px rgba(0,0,0,0.06);
+    transform: translateY(-1px);
+}
+.shopcategory-indexShort p span{
+    font-weight: 600;
+}
+.shopcategory-products{
+    width: min(1200px, 90%);
+    margin: 24px auto 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 24px;
+    row-gap: 40px;
+}
+.shopcategory-loadmore{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 120px auto;
+    width: 260px;
+    height: 64px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #111 0%, #333 100%);
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    box-shadow: 0 14px 30px rgba(0,0,0,0.15);
+    transition: transform 200ms ease, box-shadow 200ms ease, background 200ms ease;
+    cursor: pointer;
+}
+.shopcategory-loadmore:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 18px 36px rgba(0,0,0,0.2);
+    background: linear-gradient(135deg, #000 0%, #222 100%);
+}
+@media (max-width:840px){
+
+    .shopcategory-banner{
+        margin: 9px auto;
+        width: 96%;
+        max-height: 200px;
+    }
+    .shopcategory-indexShort{
+        flex-direction: row;
+        width: 96%;
+        margin: 16px auto 6px auto;
+        padding: 10px 12px;
+    }
+    .shopcategory-short{
+        padding: 8px 12px;
+        border-radius: 20px;
+    }
+
+    .shopcategory-products{
+        width: 96%;
+        margin: 10px auto 0 auto;
+        grid-template-columns:1fr;
+        column-gap: 16px;
+        row-gap: 18px;
+    }
+    .shopcategory-loadmore{
+        margin: 60px auto;
+        width: 220px;
+        height: 52px;
+        font-size: 16px;
+    }
+
+}

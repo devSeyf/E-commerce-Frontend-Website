@@ -1,0 +1,151 @@
+.hero{
+    height: 100vh;
+    background: radial-gradient(1200px 600px at 20% 10%, #ffe9f9 0%, rgba(255, 233, 249, 0) 60%),
+                radial-gradient(900px 500px at 80% 20%, #e6fff2 0%, rgba(230, 255, 242, 0) 55%),
+                linear-gradient(180deg,#fde1ff,#e1ffea22 60%);
+    display: flex;
+    position: relative;
+    overflow: hidden;
+}
+.hero-bg-blob{
+    position: absolute;
+    filter: blur(60px);
+    opacity: 0.5;
+    z-index: 0;
+}
+.hero-bg-blob--one{
+    width: 320px;
+    height: 320px;
+    background: #ffd2ef;
+    top: -60px;
+    left: -60px;
+    border-radius: 50%;
+}
+.hero-bg-blob--two{
+    width: 420px;
+    height: 420px;
+    background: #d1ffe5;
+    bottom: -120px;
+    right: -100px;
+    border-radius: 50%;
+}
+.hero-left{
+    flex: 1;
+    /* If an element has flex: 1, this means the size of all of the other elements will have the same width as their content, but the element with flex: 1 will have the remaining full space given to it. See the illustration below. */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+    gap: 20px;
+    padding-left:180px;
+    line-height: 1.1;
+    position: relative;
+    z-index: 1;
+}
+.hero-left h2{
+    color:#090909;
+    font-size: 26px;
+    font-weight: 600;
+}
+.hero-eyebrow{
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #555;
+}
+.hero-left p{
+    color:#090909;
+    font-size: 100px;
+    font-weight: 700;
+}
+.hero-gradient-text{
+    background: linear-gradient(90deg, #111 0%, #444 50%, #111 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.hero-hand-icon{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.hero-hand-icon img{
+    width: 105px;
+}
+.hero-latest-btn{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 310px;
+    height: 70px;
+    border-radius: 75px;
+    margin-top: 30px;
+    background: linear-gradient(135deg, #ff4141 0%, #ff6b6b 100%);
+    color: white;
+    font-size: 22px;
+    font-weight: 600;
+    box-shadow: 0 12px 30px rgba(255, 65, 65, 0.35);
+    border: 0;
+    cursor: pointer;
+    transition: box-shadow 200ms ease, transform 200ms ease;
+}
+.hero-latest-btn:hover{
+    box-shadow: 0 16px 36px rgba(255, 65, 65, 0.45);
+}
+.hero-latest-btn img{
+    width: 24px;
+    height: 24px;
+}
+.hero-right{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+}
+.hero-image{
+    filter: drop-shadow(0 30px 60px rgba(0,0,0,0.15));
+    will-change: transform;
+}
+@media (max-width:840px){
+    .hero{
+        flex-direction: column;
+        margin-bottom: 50px;
+    }
+    .hero-left{
+        gap: 10px;
+        padding-left:30px;
+        line-height: 1.0;
+        margin-top: 20px;
+    }
+    .hero-left h2{
+        font-size: 20px;
+    }
+    .hero-left p{
+        /* color:#090909; */
+        font-size: 35px;
+        /* font-weight: 700; */
+       
+    }
+    .hero-hand-icon img{
+        width: 45px;
+    }
+    .hero-latest-btn{
+        gap: 8px;
+        width: 200px;
+        height: 48px;
+        border-radius: 65px;
+        margin-top: 18px;
+        font-size: 14px;
+        font-weight: 600;
+    }
+    .hero-latest-btn img{
+        width: 18px;
+    }
+    .hero-right img{
+        width: 320px;
+        padding: 10px;
+    }
+
+}
